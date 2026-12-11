@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="52" viewBox="0 0 840 52">
+<style>text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;letter-spacing:1px}</style>
+<rect width="840" height="52" rx="10" fill="#f6f6f4"/>
+<text x="140" y="30" text-anchor="middle" font-size="12.5" fill="#8a8a8a" letter-spacing="1.5">WORK EXPERIENCE</text><text x="420" y="30" text-anchor="middle" font-size="12.5" fill="#141414" letter-spacing="1.5">PROJECTS</text><rect x="300" y="46" width="240" height="2" fill="#141414"/><text x="700" y="30" text-anchor="middle" font-size="12.5" fill="#8a8a8a" letter-spacing="1.5">ABOUT</text><rect x="20" y="47" width="800" height="1" fill="#dcdcdc"/>
+</svg>

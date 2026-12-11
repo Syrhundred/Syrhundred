@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="104" viewBox="0 0 840 104">
+<style>text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;letter-spacing:1px}</style>
+<rect width="840" height="104" rx="10" fill="#111111"/>
+<rect x="40" y="12" width="40" height="40" rx="8" fill="#eaf4f3" stroke="#d5e6e4"/>
+<path d="M60 24 L48 21 L48 41 L60 44 Z M60 24 L72 21 L72 41 L60 44 Z" fill="none" stroke="#1f9e95" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="96" y="28" font-size="13.5" fill="#e6e6e6" letter-spacing="1.5">EDUKEY</text>
+<text x="96" y="47" font-size="10" fill="#777777">03 — WEBSITE — 2026</text>
+<text x="96" y="68" font-size="12.5" fill="#bdbdbd">ONLINE UNT PREP: GRANT CALCULATOR, PRACTICE TEST</text>
+<text x="96" y="88" font-size="12.5" fill="#bdbdbd">KAZAKH + RUSSIAN</text>
+<rect x="730" y="33" width="70" height="36" fill="none" stroke="#e6e6e6" stroke-width="1"/>
+<text x="765" y="56" text-anchor="middle" font-size="12" fill="#e6e6e6">VIEW</text>
+</svg>
